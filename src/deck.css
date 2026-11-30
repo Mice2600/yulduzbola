@@ -156,3 +156,17 @@ em { font-style: normal; color: var(--gold); }
 .facts { margin-top: 36px; } .facts > div { padding: 30px 34px; } .facts ul { font-size: 25.5px; gap: 12px; } .facts h3 { font-size: 34px; margin-bottom: 16px; }
 .numbers { margin-top: 26px; padding: 24px 20px; } .numbers b { font-size: 78px; } .numbers span { font-size: 23px; }
 .slide.night.pad:has(.tasks) .note { max-width: 1160px; font-size: 27px; }
+
+/* 10 kindergarten & school */
+.edu h2 { font-size: 64px; }
+.edu .lead { font-size: 27px; max-width: 30em; margin-top: 18px; }
+.cmp { border-collapse: separate; border-spacing: 0 8px; margin-top: 20px; font-size: 25px; width: 100%; }
+.cmp th { text-align: left; font-family: var(--display); font-weight: 800; font-size: 27px; padding: 0 18px 2px; color: var(--indigo); }
+.cmp td { background: #fff; padding: 11px 18px; font-weight: 800; color: var(--ink); }
+.cmp td:first-child { border-radius: 18px 0 0 18px; color: var(--mute); font-weight: 700; font-size: 20px; text-transform: uppercase; letter-spacing: .04em; }
+.cmp td:last-child { border-radius: 0 18px 18px 0; }
+.edu .note.dark { font-size: 23px; margin-top: 16px; line-height: 1.35; }
+.pair { display: flex; gap: 34px; flex: none; align-items: flex-start; }
+.pair figure { margin: 0; text-align: center; } .pair .phone { --w: 300px; }
+.pair figure:last-child { margin-top: 70px; }
+.pair figcaption { font-family: var(--display); font-weight: 800; font-size: 28px; margin-top: 18px; color: var(--indigo); }

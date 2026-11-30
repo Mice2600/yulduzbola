@@ -1,4 +1,4 @@
-// The presentation: 11 slides, 16:9 (1920x1080 px each). Printed to PDF by tools/pdf.mjs.
+// The presentation: 12 slides, 16:9 (1920x1080 px each). Printed to PDF by tools/pdf.mjs.
 import QRCode from 'qrcode';
 import fs from 'node:fs';
 import { T } from './i18n.mjs';
@@ -17,7 +17,7 @@ export async function deck(lang) {
   const ph = (n, cls = '') => `<div class="phone ${cls}"><div class="phone-body"><div class="phone-screen"><img src="${B}img/app/${n}-${lang}.webp" alt=""></div><i class="island"></i><i class="sb"><b>9:41</b><u></u></i><i class="homebar"></i></div></div>`;
   const strip = (s) => s.replace(/<\/?em>/g, '');
   const em = (s) => s; // titles keep their <em> accent
-  const foot = (n) => `<a class="corner" href="${pageUrl}"><span>⭐</span>${shortUrl}</a><span class="num">${String(n).padStart(2, '0')} / 11</span>`;
+  const foot = (n) => `<a class="corner" href="${pageUrl}"><span>⭐</span>${shortUrl}</a><span class="num">${String(n).padStart(2, '0')} / 12</span>`;
   const qrCard = (cls = '') => `<a class="qr ${cls}" href="${pageUrl}">${qr}<span><small>${t.d_scan}</small><b>${shortUrl}</b></span></a>`;
 
   const slides = [
@@ -59,16 +59,21 @@ export async function deck(lang) {
     `<section class="slide sunset pad"><div class="row"><div class="col-text wide"><p class="kicker">${t.rew_kicker}</p><h2>${t.rew_title}</h2><p class="lead">${t.d_rew_text}</p>
         <div class="shop">${rewards.map((r) => `<div><i>${r.emoji}</i><b>${t[r.key]}</b><strong>⭐ ${r.cost}</strong></div>`).join('')}</div></div>
       <div class="duo"><figure class="photo"><img src="${img('teen.jpg')}" alt=""></figure>${ph('leaderboard', 'over')}</div></div>${foot(9)}</section>`,
-    // 10 honest status
+    // 10 kindergarten & school edition
+    `<section class="slide lilac pad edu"><div class="row"><div class="col-text"><p class="kicker">${t.edu_kicker}</p><h2>${em(t.edu_title)}</h2><p class="lead">${t.edu_text}</p>
+      <table class="cmp"><tr><th></th><th>🧸 ${t.edu_kg}</th><th>🎒 ${t.edu_school}</th></tr>${['who', 'kid', 'grp', 'age'].map((k) => `<tr><td>${t['edu_w_' + k]}</td><td>${t['edu_w_' + k + '_kg']}</td><td>${t['edu_w_' + k + '_sc']}</td></tr>`).join('')}</table>
+      <p class="note dark">◐ ${t.edu_status}</p></div>
+      <div class="pair"><figure>${ph('edu-kgtasks')}<figcaption>🧸 ${t.edu_kg}</figcaption></figure><figure>${ph('edu-schooltasks')}<figcaption>🎒 ${t.edu_school}</figcaption></figure></div></div>${foot(10)}</section>`,
+    // 11 honest status
     `<section class="slide cream pad"><p class="kicker">${t.facts_kicker}</p><h2>${t.facts_title}</h2>
       <div class="facts"><div class="ok"><h3><i>✓</i>${t.f_works}</h3><ul><li>${t.fw1}</li><li>${t.fw2}</li><li>${t.fw3}</li><li>${t.fw4}</li></ul></div>
         <div class="test"><h3><i>◐</i>${t.f_test}</h3><ul><li>${t.ft1}</li><li>${t.ft2}</li></ul></div>
         <div class="no"><h3><i>○</i>${t.f_not}</h3><ul><li>${t.fn1}</li><li>${t.fn2}</li><li>${t.fn3}</li></ul></div></div>
-      <div class="numbers"><div><b>8</b><span>${t.n1}</span></div><div><b>16</b><span>${t.n2}</span></div><div><b>3</b><span>${t.n3}</span></div><div><b>3–14</b><span>${t.n4}</span></div><div><b>0</b><span>${t.n5}</span></div></div>${foot(10)}</section>`,
-    // 11 closing
+      <div class="numbers"><div><b>8</b><span>${t.n1}</span></div><div><b>16</b><span>${t.n2}</span></div><div><b>3</b><span>${t.n3}</span></div><div><b>3–14</b><span>${t.n4}</span></div><div><b>0</b><span>${t.n5}</span></div></div>${foot(11)}</section>`,
+    // 12 closing
     `<section class="slide closing"><img class="bg" src="${img('night.jpg')}" alt=""><div class="shade-t"></div>
       <div class="closing-in"><p class="brand"><span>⭐</span>YulduzBola</p><h1>${t.fin_title}</h1><p class="lead">${t.fin_text}</p>
-        <div class="closing-cta">${qrCard('big')}<div><p class="kicker">${t.d_try}</p><a class="url" href="${pageUrl}">${shortUrl}</a><p class="chip"><i></i>${t.d_privacy}</p></div></div></div>${foot(11)}</section>`,
+        <div class="closing-cta">${qrCard('big')}<div><p class="kicker">${t.d_try}</p><a class="url" href="${pageUrl}">${shortUrl}</a><p class="chip"><i></i>${t.d_privacy}</p></div></div></div>${foot(12)}</section>`,
   ];
 
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>${strip(t.title)}</title>

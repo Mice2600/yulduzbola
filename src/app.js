@@ -196,6 +196,15 @@
     });
   }
 
+  // ---------- kindergarten / school switch ----------
+  var eduUi = $('eduUi'), eduBtns = document.querySelectorAll('.edu-switch [data-m]');
+  [].forEach.call(eduBtns, function (b) {
+    b.addEventListener('click', function () {
+      eduUi.dataset.m = b.dataset.m;
+      [].forEach.call(eduBtns, function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+    });
+  });
+
   // ---------- reveal on scroll, nav ----------
   var io = new IntersectionObserver(function (en) { en.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: .15 });
   [].forEach.call(document.querySelectorAll('.reveal'), function (el) { io.observe(el); });

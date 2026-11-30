@@ -5,6 +5,8 @@ import { tasks, badges, ranks, rewards } from './data/app.mjs';
 import fs from 'node:fs';
 
 const A = JSON.parse(fs.readFileSync(new URL('./data/app-i18n.json', import.meta.url), 'utf8'));
+// task names of the kindergarten & school edition, copied from that app (E:\Programs\yulduzbola_maktab)
+const E = JSON.parse(fs.readFileSync(new URL('./data/edu-tasks.json', import.meta.url), 'utf8'));
 const B = site.base;
 export const langUrl = (l) => (l === 'uz' ? B : `${B}${l}/`);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
@@ -48,7 +50,7 @@ ${langs.map((l) => `<link rel="alternate" hreflang="${l}" href="${site.url}${l =
 <header class="nav" id="nav">
   <a class="logo" href="#top"><span class="logo-star">⭐</span>YulduzBola</a>
   <nav class="nav-links">
-    <a href="#demo">${t.nav_demo}</a><a href="#parents">${t.nav_parents}</a><a href="#kids">${t.nav_kids}</a><a href="#facts">${t.nav_facts}</a><a href="#downloads">${t.nav_pdf}</a>
+    <a href="#demo">${t.nav_demo}</a><a href="#parents">${t.nav_parents}</a><a href="#kids">${t.nav_kids}</a><a href="#edu">${t.nav_edu}</a><a href="#facts">${t.nav_facts}</a><a href="#downloads">${t.nav_pdf}</a>
   </nav>
   <div class="nav-right">
     <div class="wallet" id="wallet" title="${esc(t.your_stars)}" aria-label="${esc(t.your_stars)}"><span class="wallet-star">⭐</span><b id="walletN">0</b></div>
@@ -238,6 +240,37 @@ ${langs.map((l) => `<link rel="alternate" hreflang="${l}" href="${site.url}${l =
       <figure class="photo tilt-r"><img src="${B}img/teen.jpg" alt="" loading="lazy"></figure>
       ${phone('rewards', lang, 'sm over', '')}
     </div>
+  </div>
+</section>
+
+<section class="edu lilac" id="edu">
+  <div class="wrap">
+    <p class="kicker">${t.edu_kicker}</p>
+    <h2>${t.edu_title}</h2>
+    <p class="lead">${t.edu_text}</p>
+    <div class="edu-switch" role="tablist" aria-label="${esc(t.edu_pick)}">
+      <span>${t.edu_pick}</span>
+      <button role="tab" data-m="kg" aria-selected="true">🧸 ${t.edu_kg}</button>
+      <button role="tab" data-m="school" aria-selected="false">🎒 ${t.edu_school}</button>
+    </div>
+    <div class="edu-ui" id="eduUi" data-m="kg">
+      <div class="edu-left">
+        <figure class="photo edu-pic"><img class="m-kg" src="${B}img/edu-kg.jpg" alt="" loading="lazy"><img class="m-school" src="${B}img/edu-school.jpg" alt="" loading="lazy"></figure>
+        <dl class="edu-words">${['who', 'kid', 'grp', 'age'].map((k) => `<div><dt>${t['edu_w_' + k]}</dt><dd><span class="m-kg">${t['edu_w_' + k + '_kg']}</span><span class="m-school">${t['edu_w_' + k + '_sc']}</span></dd></div>`).join('')}</dl>
+        <p class="edu-tlabel">${t.edu_tasks}</p>
+        ${['kg', 'school'].map((m) => `<div class="edu-tasks m-${m}">${E[lang][m].map((x) => `<span class="etask"><img src="${B}img/edu/${x.id}.webp" alt="" loading="lazy">${esc(x.name)}${x.new ? `<b>${t.edu_new}</b>` : ''}</span>`).join('')}</div>`).join('\n        ')}
+      </div>
+      <div class="edu-phones">
+        <div class="m-kg">${phone('edu-kgstart', lang, '', t.edu_start)}${phone('edu-kgtasks', lang, '', t.edu_tasks_cap)}</div>
+        <div class="m-school">${phone('edu-schoolstart', lang, '', t.edu_start)}${phone('edu-schooltasks', lang, '', t.edu_tasks_cap)}</div>
+      </div>
+    </div>
+    <div class="feat3">
+      <div class="feat reveal"><span>📱</span><h3>${t.edu_f1_t}</h3><p>${t.edu_f1_d}</p></div>
+      <div class="feat reveal"><span>📝</span><h3>${t.edu_f2_t}</h3><p>${t.edu_f2_d}</p></div>
+      <div class="feat reveal"><span>🔥</span><h3>${t.edu_f3_t}</h3><p>${t.edu_f3_d}</p></div>
+    </div>
+    <p class="edu-status"><i></i>${t.edu_status}</p>
   </div>
 </section>
 

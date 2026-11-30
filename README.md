@@ -41,6 +41,11 @@ The "Works today / In testing / Not yet" block is the honest status of the proje
   `node tools/appshots.mjs scratch/app <lang>` (serve `public/` first: `node tools/serve.mjs public`).
 - `public/img/tasks/*.webp`: the app's own task illustrations.
 - `python -I tools/images.py` turns `scratch/gen` and `scratch/app` into `public/img`.
+- Kindergarten & school section (`#edu`, slide 10): it shows the separate app "YulduzBola Ta'lim"
+  (`E:\Programs\yulduzbola_maktab`). Its screens `public/img/app/edu-*.webp` come from that app's web build:
+  `flutter build web` there, serve `build/web` on port 8140, run `node tools/edushots.mjs`, then
+  `python -I tools/eduimages.py` (also copies its two start pictures and task art to `public/img/edu*`).
+  The task names in `src/data/edu-tasks.json` are copied from that app's `assets/i18n/i18n.json`.
 
 ## The live demo
 

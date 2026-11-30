@@ -1,0 +1,344 @@
+{
+ "uz": {
+  "kg": [
+   {
+    "id": "dress",
+    "emoji": "🧥",
+    "name": "Mustaqil kiyinish",
+    "new": true
+   },
+   {
+    "id": "draw",
+    "emoji": "🖍️",
+    "name": "Rasm chizish",
+    "new": true
+   },
+   {
+    "id": "poem",
+    "emoji": "🎤",
+    "name": "She'r aytib berish",
+    "new": true
+   },
+   {
+    "id": "toys",
+    "emoji": "🧸",
+    "name": "O'yinchoqlarni joyiga qo'yish",
+    "new": false
+   },
+   {
+    "id": "handwash",
+    "emoji": "🧼",
+    "name": "Qo'lni sovunlab yuvish",
+    "new": false
+   },
+   {
+    "id": "table",
+    "emoji": "🍽️",
+    "name": "Dasturxon tuzashga yordam",
+    "new": false
+   },
+   {
+    "id": "reading",
+    "emoji": "📖",
+    "name": "Rasmli kitob ko'rish",
+    "new": false
+   },
+   {
+    "id": "plants",
+    "emoji": "🌿",
+    "name": "Gullarni sug'orish",
+    "new": false
+   },
+   {
+    "id": "trash",
+    "emoji": "🗑️",
+    "name": "Axlatni savatga tashlash",
+    "new": false
+   },
+   {
+    "id": "help",
+    "emoji": "🤝",
+    "name": "Do'stiga yordam berish",
+    "new": false
+   }
+  ],
+  "school": [
+   {
+    "id": "homework",
+    "emoji": "✏️",
+    "name": "Uy vazifasini bajarish",
+    "new": false
+   },
+   {
+    "id": "reading",
+    "emoji": "📖",
+    "name": "Kitob o'qish",
+    "new": false
+   },
+   {
+    "id": "backpack",
+    "emoji": "🎒",
+    "name": "Portfelni yig'ish",
+    "new": false
+   },
+   {
+    "id": "sweep",
+    "emoji": "🧹",
+    "name": "Navbatchilik: sinfni supurish",
+    "new": false
+   },
+   {
+    "id": "plants",
+    "emoji": "🌿",
+    "name": "Gullarni sug'orish",
+    "new": false
+   },
+   {
+    "id": "trash",
+    "emoji": "🗑️",
+    "name": "Axlatni savatga tashlash",
+    "new": false
+   },
+   {
+    "id": "handwash",
+    "emoji": "🧼",
+    "name": "Qo'lni sovunlab yuvish",
+    "new": false
+   },
+   {
+    "id": "help",
+    "emoji": "🤝",
+    "name": "Do'stiga yordam berish",
+    "new": false
+   }
+  ]
+ },
+ "ru": {
+  "kg": [
+   {
+    "id": "dress",
+    "emoji": "🧥",
+    "name": "Одеться самому",
+    "new": true
+   },
+   {
+    "id": "draw",
+    "emoji": "🖍️",
+    "name": "Нарисовать рисунок",
+    "new": true
+   },
+   {
+    "id": "poem",
+    "emoji": "🎤",
+    "name": "Рассказать стишок",
+    "new": true
+   },
+   {
+    "id": "toys",
+    "emoji": "🧸",
+    "name": "Убрать игрушки на место",
+    "new": false
+   },
+   {
+    "id": "handwash",
+    "emoji": "🧼",
+    "name": "Помыть руки с мылом",
+    "new": false
+   },
+   {
+    "id": "table",
+    "emoji": "🍽️",
+    "name": "Помочь накрыть на стол",
+    "new": false
+   },
+   {
+    "id": "reading",
+    "emoji": "📖",
+    "name": "Посмотреть книжку",
+    "new": false
+   },
+   {
+    "id": "plants",
+    "emoji": "🌿",
+    "name": "Полить цветы",
+    "new": false
+   },
+   {
+    "id": "trash",
+    "emoji": "🗑️",
+    "name": "Выбросить мусор в корзину",
+    "new": false
+   },
+   {
+    "id": "help",
+    "emoji": "🤝",
+    "name": "Помочь другу",
+    "new": false
+   }
+  ],
+  "school": [
+   {
+    "id": "homework",
+    "emoji": "✏️",
+    "name": "Сделать домашнее задание",
+    "new": false
+   },
+   {
+    "id": "reading",
+    "emoji": "📖",
+    "name": "Почитать книгу",
+    "new": false
+   },
+   {
+    "id": "backpack",
+    "emoji": "🎒",
+    "name": "Собрать портфель",
+    "new": false
+   },
+   {
+    "id": "sweep",
+    "emoji": "🧹",
+    "name": "Дежурство: подмести класс",
+    "new": false
+   },
+   {
+    "id": "plants",
+    "emoji": "🌿",
+    "name": "Полить цветы",
+    "new": false
+   },
+   {
+    "id": "trash",
+    "emoji": "🗑️",
+    "name": "Выбросить мусор в корзину",
+    "new": false
+   },
+   {
+    "id": "handwash",
+    "emoji": "🧼",
+    "name": "Помыть руки с мылом",
+    "new": false
+   },
+   {
+    "id": "help",
+    "emoji": "🤝",
+    "name": "Помочь другу",
+    "new": false
+   }
+  ]
+ },
+ "en": {
+  "kg": [
+   {
+    "id": "dress",
+    "emoji": "🧥",
+    "name": "Get dressed by yourself",
+    "new": true
+   },
+   {
+    "id": "draw",
+    "emoji": "🖍️",
+    "name": "Draw a picture",
+    "new": true
+   },
+   {
+    "id": "poem",
+    "emoji": "🎤",
+    "name": "Say a poem",
+    "new": true
+   },
+   {
+    "id": "toys",
+    "emoji": "🧸",
+    "name": "Put the toys away",
+    "new": false
+   },
+   {
+    "id": "handwash",
+    "emoji": "🧼",
+    "name": "Wash hands with soap",
+    "new": false
+   },
+   {
+    "id": "table",
+    "emoji": "🍽️",
+    "name": "Help set the table",
+    "new": false
+   },
+   {
+    "id": "reading",
+    "emoji": "📖",
+    "name": "Look at a picture book",
+    "new": false
+   },
+   {
+    "id": "plants",
+    "emoji": "🌿",
+    "name": "Water the flowers",
+    "new": false
+   },
+   {
+    "id": "trash",
+    "emoji": "🗑️",
+    "name": "Put rubbish in the bin",
+    "new": false
+   },
+   {
+    "id": "help",
+    "emoji": "🤝",
+    "name": "Help a friend",
+    "new": false
+   }
+  ],
+  "school": [
+   {
+    "id": "homework",
+    "emoji": "✏️",
+    "name": "Do your homework",
+    "new": false
+   },
+   {
+    "id": "reading",
+    "emoji": "📖",
+    "name": "Read a book",
+    "new": false
+   },
+   {
+    "id": "backpack",
+    "emoji": "🎒",
+    "name": "Pack your school bag",
+    "new": false
+   },
+   {
+    "id": "sweep",
+    "emoji": "🧹",
+    "name": "Class duty: sweep the room",
+    "new": false
+   },
+   {
+    "id": "plants",
+    "emoji": "🌿",
+    "name": "Water the flowers",
+    "new": false
+   },
+   {
+    "id": "trash",
+    "emoji": "🗑️",
+    "name": "Put rubbish in the bin",
+    "new": false
+   },
+   {
+    "id": "handwash",
+    "emoji": "🧼",
+    "name": "Wash hands with soap",
+    "new": false
+   },
+   {
+    "id": "help",
+    "emoji": "🤝",
+    "name": "Help a friend",
+    "new": false
+   }
+  ]
+ }
+}
