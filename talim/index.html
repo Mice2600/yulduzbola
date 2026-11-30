@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <base href="/yulduzbola/talim/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="YulduzBola Ta'lim: bog'cha va maktabda yaxshi ishlar yulduzga aylanadi.">
+  <title>YulduzBola Ta'lim</title>
+  <!-- iPhone: Safari, Share, Add to Home Screen opens it full screen like an app -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="YulduzBola Ta'lim">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#FFF9F0">
+  <style>
+    html,body{margin:0;height:100%;background:#FFF9F0;overflow:hidden}
+    #boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;font:800 20px system-ui,sans-serif;color:#845EC2;transition:opacity .4s}
+    #boot i{font-style:normal;font-size:54px;animation:p 1.2s ease-in-out infinite}
+    @keyframes p{50%{transform:scale(1.18) rotate(12deg)}}
+  </style>
+</head>
+<body>
+  <div id="boot" role="status" aria-label="YulduzBola Ta'lim"><i>⭐</i><span>YulduzBola Ta'lim</span></div>
+  <script>
+    window.addEventListener('flutter-first-frame',function(){var b=document.getElementById('boot');b.style.opacity=0;setTimeout(function(){b.remove()},450)});
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
