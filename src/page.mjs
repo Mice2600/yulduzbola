@@ -122,6 +122,7 @@ ${langs.map((l) => `<link rel="alternate" hreflang="${l}" href="${site.url}${l =
         <a class="btn btn-ghost sm" href="${B}demo/?as=aziz&lang=${lang}#/home" target="_blank" rel="noopener">↗ ${t.demo_open}</a>
       </div>
       <p class="fine">${t.demo_note}</p>
+      <div class="app-box"><a class="btn btn-gold sm" href="${B}app/?v=1" target="_blank" rel="noopener">${t.app_btn}</a><p>${t.app_tip}</p></div>
     </div>
     <div class="demo-stage">
       <div class="phone live" id="demoPhone"><div class="phone-body">

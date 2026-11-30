@@ -356,3 +356,23 @@ const EDU = {
   },
 };
 for (const l of langs) Object.assign(T[l], EDU[l]);
+
+// The real web app at /app/ (iPhone too). Added to T below.
+const APP = {
+  uz: {
+    app_btn: '📱 Telefonda ishlatish (iPhone ham)',
+    app_tip: "Bu demo emas, bo'sh haqiqiy ilova: oilangizni o'zingiz qo'shasiz (ota-ona PIN-kodi: 1234). iPhone'da: Safari'da oching, «Ulashish» → «Bosh ekranga qo'shish». Ma'lumot shu telefonning brauzerida qoladi.",
+    fn2: "App Store'da yo'q (iPhone uchun veb-ilova bor)",
+  },
+  ru: {
+    app_btn: '📱 Пользоваться на телефоне (и на iPhone)',
+    app_tip: 'Это не демо, а настоящее пустое приложение: семью вы добавляете сами (PIN родителя: 1234). На iPhone: откройте в Safari, «Поделиться» → «На экран „Домой“». Данные остаются в браузере этого телефона.',
+    fn2: 'Нет в App Store (для iPhone есть веб-версия)',
+  },
+  en: {
+    app_btn: '📱 Use it on your phone (iPhone too)',
+    app_tip: "This is not the demo but the real, empty app: you add your own family (parent PIN: 1234). On iPhone: open it in Safari, then Share → Add to Home Screen. The data stays in that phone's browser.",
+    fn2: 'Not in the App Store (there is a web version for iPhone)',
+  },
+};
+for (const l of langs) Object.assign(T[l], APP[l]);

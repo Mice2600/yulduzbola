@@ -298,6 +298,10 @@ input[type=range]::-moz-range-thumb { width: 30px; height: 30px; border-radius: 
 .confetti { position: fixed; z-index: 85; top: -20px; pointer-events: none; animation: fall linear forwards; }
 @keyframes fall { to { transform: translateY(110vh) rotate(720deg); } }
 
+/* the real web app (iPhone too) */
+.app-box { margin-top: 22px; padding: 18px 20px; border-radius: 22px; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .18); }
+.app-box p { font-size: 15px; line-height: 1.45; color: #d9d2f3; margin-top: 12px; }
+
 /* kindergarten & school edition */
 .edu-switch { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 30px; }
 .edu-switch span { font-weight: 800; color: var(--indigo); margin-right: 4px; }
