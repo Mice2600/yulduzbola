@@ -376,3 +376,20 @@ const APP = {
   },
 };
 for (const l of langs) Object.assign(T[l], APP[l]);
+
+// The teacher web app (kindergarten & school) at /talim/. Added to T below.
+const TAL = {
+  uz: {
+    edu_app_btn: '📱 Telefonda ishlatish (iPhone ham)',
+    edu_app_tip: "Bu bog'cha va maktab ilovasining o'zi. Birinchi ochilganda «Bog'cha» yoki «Maktab»ni tanlang, so'ng tarbiyachi yoki o'qituvchi PIN-kod 1234 bilan kirib, bolalarni qo'shadi. iPhone'da: Safari → «Ulashish» → «Bosh ekranga qo'shish».",
+  },
+  ru: {
+    edu_app_btn: '📱 Пользоваться на телефоне (и на iPhone)',
+    edu_app_tip: 'Это само приложение для детсада и школы. При первом запуске выберите «Детский сад» или «Школа», затем воспитатель или учитель входит с PIN 1234 и добавляет детей. На iPhone: Safari → «Поделиться» → «На экран „Домой“».',
+  },
+  en: {
+    edu_app_btn: '📱 Use it on your phone (iPhone too)',
+    edu_app_tip: 'This is the kindergarten & school app itself. On the first start pick Kindergarten or School, then the teacher logs in with PIN 1234 and adds the children. On iPhone: Safari → Share → Add to Home Screen.',
+  },
+};
+for (const l of langs) Object.assign(T[l], TAL[l]);

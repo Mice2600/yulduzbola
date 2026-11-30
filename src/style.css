@@ -301,6 +301,8 @@ input[type=range]::-moz-range-thumb { width: 30px; height: 30px; border-radius: 
 /* the real web app (iPhone too) */
 .app-box { margin-top: 22px; padding: 18px 20px; border-radius: 22px; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .18); }
 .app-box p { font-size: 15px; line-height: 1.45; color: #d9d2f3; margin-top: 12px; }
+.app-box.light { background: #fff; border-color: rgba(132, 94, 194, .25); max-width: 48em; box-shadow: 0 8px 24px rgba(29, 20, 56, .07); }
+.app-box.light p { color: var(--mute); }
 
 /* kindergarten & school edition */
 .edu-switch { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 30px; }

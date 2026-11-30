@@ -1,0 +1,35 @@
+{
+    "name": "YulduzBola Ta'lim",
+    "short_name": "YulduzBola Ta'lim",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#FFF9F0",
+    "theme_color": "#845EC2",
+    "description": "YulduzBola Ta'lim: bog'cha va maktabda yaxshi ishlar yulduzga aylanadi.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

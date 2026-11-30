@@ -272,6 +272,7 @@ ${langs.map((l) => `<link rel="alternate" hreflang="${l}" href="${site.url}${l =
       <div class="feat reveal"><span>🔥</span><h3>${t.edu_f3_t}</h3><p>${t.edu_f3_d}</p></div>
     </div>
     <p class="edu-status"><i></i>${t.edu_status}</p>
+    <div class="app-box light"><a class="btn btn-gold sm" href="${B}talim/" target="_blank" rel="noopener">${t.edu_app_btn}</a><p>${t.edu_app_tip}</p></div>
   </div>
 </section>
 
